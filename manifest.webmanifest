@@ -1,0 +1,36 @@
+{
+ "name": "Ordensland",
+ "short_name": "Ordensland",
+ "lang": "de",
+ "description": "Rundenbasiertes Aufbau- und Strategiespiel im Ordensland an der Ostsee, ab 1231.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#17140f",
+ "theme_color": "#1d1914",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

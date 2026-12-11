@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Ordensland – Prototyp</title>
+<meta name="claude:search" content="Rundenbasiertes Aufbau- und Strategiespiel als spielbarer Prototyp: Siedler gründen Orte im mittelalterlichen Ordensland an der Ostsee, roden Wald, legen Äcker an und bauen Wirtschaftsketten auf. Mit Forschungsbaum, Handel und unterschiedlich starken Militäreinheiten gegen befestigte Burgwälle. Hexfeld-Karte als frei drehbare 3D-Landschaft oder flache Karte, bedienbar mit Maus und Touch.">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
+
+  <script type="module" crossorigin src="./assets/index-D6_vubf7.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D9jolbR9.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#1d1914">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Ordensland">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+</head>
+<body>
+<div id="app">
+<header>
+ <h1><svg class="cross" viewBox="0 0 20 20"><rect width="20" height="20" rx="3" fill="#fff"/><path d="M8 2h4v6h6v4h-6v6H8v-6H2V8h6z" fill="#000"/></svg><span class="tt">Ordensland</span></h1>
+ <span class="stat" id="sYear"></span>
+ <span class="stat ico" id="stMark" data-ic="mark"><b id="sMark"></b></span>
+ <span class="stat ico" id="stGlaube" data-ic="glaube"><b id="sGlaube"></b></span>
+ <button class="stat ico res" id="sRes" data-ic="wissen"></button>
+ <button class="stat ico" id="sMis" data-ic="missionen" hidden></button>
+ <span class="sp"></span>
+ <nav id="adv">
+  <button id="bTowns" data-ic="orte" data-tt="Orte im Überblick&#10;F2"></button>
+  <button id="bUnits" data-ic="einheiten" data-tt="Einheiten im Überblick&#10;F3"></button>
+  <button id="bHero" data-ic="held" data-tt="Gebietiger: Fertigkeiten und Studium"></button>
+  <button id="bPow" data-ic="maechte" data-tt="Mächte und Rivalen&#10;F4"></button>
+  <button id="bPapst" data-ic="papst" data-tt="Papst: Glaubenspunkte und Gnaden&#10;F5"></button>
+  <button id="bMis" data-ic="missionen" data-tt="Historische Missionen&#10;F7"></button>
+  <button id="bLex" data-ic="chronik" data-tt="Chronik des Ordenslands&#10;F8"></button>
+  <button id="bZiele" data-ic="ziele" data-tt="Ziele: Siege, Missionen, Wertung, Statistik&#10;F9 · Statistik F10"></button>
+  <button id="bLog" data-ic="meldungen" data-tt="Alle Meldungen"></button>
+  <button id="bHelp" data-ic="hilfe" data-tt="Hilfe: Regeln und Tasten&#10;F1"></button>
+  <button id="bSave" data-ic="spielstand" data-tt="Spiel&#10;Speichern, laden, neues Spiel, Einstellungen"></button>
+ </nav>
+</header>
+<div id="wrap">
+ <div id="mapbox"><canvas id="tg"></canvas><canvas id="gl"></canvas><canvas id="cv"></canvas>
+  <div id="card"></div><div id="notes"></div><div id="tip"></div><div id="rat"></div><div id="ylegend"></div>
+  <div id="zoom"><button id="zIn" aria-label="Hineinzoomen" data-tt="Hineinzoomen&#10;+">+</button><button id="zOut" aria-label="Herauszoomen" data-tt="Herauszoomen&#10;−">−</button><button id="zRotL" class="r3" aria-label="Nach links drehen">⟲</button><button id="zRotR" class="r3" aria-label="Nach rechts drehen">⟳</button><button id="zErtrag" class="r2" aria-label="Erträge zeigen" data-tt="Erträge je Feld zeigen&#10;Y" data-ic="nahrung"></button><button id="zMode" class="mode"></button></div>
+  <div id="endbox"><button id="bEndF" aria-label="Runde trotzdem beenden" style="display:none" data-ic="ende"></button><button id="bEnd" class="main">Runde beenden</button></div>
+ </div>
+</div>
+</div>
+<div id="modal"><div class="card" id="mc"></div></div>
+</body>
+</html>
