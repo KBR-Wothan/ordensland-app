@@ -1,0 +1,16 @@
+Aufnahmen in diesem Ordner
+==========================
+
+inst/  Einzeltöne von Blockflöte, Fidel, Schalmei (Shanai), Laute (Konzertgitarre), Chor, Cello,
+       Pauke, Taiko, Tom, Trompete und Röhrenglocken aus dem Fluid-Soundfont „FluidR3_GM“
+       (Frank Wen u. a.), als MP3 aufbereitet von https://github.com/gleitz/midi-js-soundfonts
+       Lizenz: Creative Commons Namensnennung 3.0, https://creativecommons.org/licenses/by/3.0/
+       Unverändert ausgeschnitten (jede kleine Terz ein Ton).
+
+fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogelwiese aus dem Spiel
+       0 A.D. von Wildfire Games, https://www.wildfiregames.com/ , Quelle
+       https://github.com/0ad/0ad (binaries/data/mods/public/audio)
+       Lizenz: Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 3.0,
+       https://creativecommons.org/licenses/by-sa/3.0/
+       Geändert: gekürzt, einkanalig, Lautheit angeglichen, als MP3. Die geänderten Dateien stehen
+       unter derselben Lizenz (CC BY-SA 3.0).
