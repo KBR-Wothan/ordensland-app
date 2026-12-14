@@ -17,8 +17,6 @@ fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogel
 
 stimme/ Antworten der Scharen beim Anwählen, in alten Mundarten (mittelhochdeutsch, ostmitteldeutsch,
        mittelniederdeutsch), Ordensbrüder und Ritter mit lateinischem Spruch, Söldner tschechisch, Prußen
-       altpreußisch. Gesprochen mit der freien Sprachsynthese Piper (https://github.com/rhasspy/piper, MIT),
-       Stimmen über https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models, alle CC0:
-       - de_DE-thorsten-high und de_DE-thorsten_emotional-medium: Thorsten-Voice von Thorsten Müller
-       - cs_CZ-jirka-medium (NabuCasa voice-datasets), lv_LV-aivars-medium (Raivis Dejus)
-       Leicht tiefer gestimmt (Rubber Band), Bass abgesenkt, Ränder gekürzt, lautheitsangeglichen, als MP3.
+       altpreußisch. Gesprochen mit ElevenLabs (https://elevenlabs.io, bezahlter Plan mit Nutzungsrecht
+       für die erzeugten Aufnahmen), je Schar ein Sprecher aus der ElevenLabs-Stimmenbibliothek.
+       Ränder gekürzt, lautheitsangeglichen, als MP3. Diese Aufnahmen stehen nicht unter einer freien Lizenz.
