@@ -14,6 +14,8 @@ fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogel
        https://creativecommons.org/licenses/by-sa/3.0/
        Geändert: gekürzt, einkanalig, Lautheit angeglichen, als MP3. Die geänderten Dateien stehen
        unter derselben Lizenz (CC BY-SA 3.0).
+       Ausnahme: fx/gruendung1.mp3 (Axthiebe und Ruf bei der Gründung eines Ortes) ist mit den
+       Soundeffekten von ElevenLabs erzeugt (bezahlter Plan); nicht frei lizenziert.
 
 stimme/ Antworten der Scharen beim Anwählen, in alten Mundarten (mittelhochdeutsch, ostmitteldeutsch,
        mittelniederdeutsch), Ordensbrüder und Ritter mit lateinischem Spruch, Söldner tschechisch, Prußen
