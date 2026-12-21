@@ -16,3 +16,5 @@ Nach dem ersten Aufruf liegt das Spiel im Speicher des Geräts und startet auch 
 Spielstände liegen im Speicher des Geräts. „Als Datei sichern“ legt eine Kopie ab, „Aus Datei laden“ holt sie zurück.
 
 Enthaltene Fremdbestandteile: Schriften Alegreya Sans und Alegreya SC (SIL Open Font License, `LICENSE-Schriften.txt`), three.js (MIT, `LICENSE-three.txt`).
+
+Figuren und Gebäude der Stufe 1 sind gemalt (mit KI erzeugt, nach Vorgaben aus Quellen geprüft).
