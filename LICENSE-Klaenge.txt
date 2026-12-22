@@ -17,6 +17,13 @@ fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogel
        Ausnahme: fx/gruendung1.mp3 (Axthiebe und Ruf bei der Gründung eines Ortes) ist mit den
        Soundeffekten von ElevenLabs erzeugt (bezahlter Plan); nicht frei lizenziert.
 
+       Kampfszenen (alles aus 0 A.D., wie oben, CC BY-SA 3.0; geschnitten mit werkzeuge/kampfklang.py):
+       schild, spiess, wurf, bolzen, treffer, galopp, pferdtod, mauer, ramme  gekürzt, einkanalig, angeglichen
+       winde, armbrust  Einrasten und Abschuss, aus der Aufnahme eines Torsionsgeschützes geschnitten
+       keule, lanze     gemischt: Schlag auf den Holzschild, brechendes Holz, Treffer; tiefer gesetzt
+       blide            gemischt aus zwei Wurfgeschützen, tiefer gesetzt
+       donner           Steinbüchse, gemischt: Musketenschuss tiefer gesetzt, dazu stürzendes Mauerwerk als Nachhall
+
        Arbeit auf dem Feld und in der Werkstatt (alles echte Aufnahmen, gekürzt, einkanalig, angeglichen):
        axt, stein, bauen  Holzfäller, Steinbruch und Holzbau aus 0 A.D., wie oben (CC BY-SA 3.0)
        pflug        gemischt: Hacke in Erde aus 0 A.D. und Holzwagen „WWS Woodenwagon“ (siehe flegel);
