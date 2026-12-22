@@ -17,6 +17,21 @@ fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogel
        Ausnahme: fx/gruendung1.mp3 (Axthiebe und Ruf bei der Gründung eines Ortes) ist mit den
        Soundeffekten von ElevenLabs erzeugt (bezahlter Plan); nicht frei lizenziert.
 
+       Arbeit auf dem Feld und in der Werkstatt (alles echte Aufnahmen, gekürzt, einkanalig, angeglichen):
+       axt, stein, bauen  Holzfäller, Steinbruch und Holzbau aus 0 A.D., wie oben (CC BY-SA 3.0)
+       pflug        gemischt: Hacke in Erde aus 0 A.D. und Holzwagen „WWS Woodenwagon“ (siehe flegel);
+                    die Mischung steht unter CC BY-SA 3.0
+       flegel       Dreschen mit Handflegeln, „WWS Threshing with hand flails“ (two pairs), Work With Sounds,
+                    https://commons.wikimedia.org/wiki/Commons:Work_With_Sounds , CC BY 4.0,
+                    https://creativecommons.org/licenses/by/4.0/
+       saege        „WWS Wheelwright wood saw“, Work With Sounds, CC BY 4.0
+       sichel1–3    Weizen mit der Sichel: silencyo, https://freesound.org/s/81721/ , CC0
+       sichel4–6    Gras mit Messer und Sichel: hadescolossus, https://freesound.org/s/705228/ , CC0
+       sense        Mähen mit der Sense: blukotek, https://freesound.org/s/251660/ , CC0
+       hacke        TRP, https://freesound.org/s/574860/ ; ernstBWP, https://freesound.org/s/568846/ ;
+                    dr19, https://freesound.org/s/353907/ , alle CC0
+       saat         wyronroberth, https://freesound.org/s/516249/ , CC0
+
 stimme/ Antworten der Scharen beim Anwählen, in alten Mundarten (mittelhochdeutsch, ostmitteldeutsch,
        mittelniederdeutsch), Ordensbrüder und Ritter mit lateinischem Spruch, Söldner tschechisch, Prußen
        altpreußisch. Gesprochen mit ElevenLabs (https://elevenlabs.io, bezahlter Plan mit Nutzungsrecht
