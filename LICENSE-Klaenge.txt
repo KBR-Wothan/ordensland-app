@@ -50,6 +50,8 @@ stimme/ Antworten der Scharen beim Anwählen, in alten Mundarten (mittelhochdeut
        Lautheit angeglichen (−16 LUFS), Stille am Ende gekürzt, als MP3 mit 96 kbit/s.
        Diese Aufnahmen stehen nicht unter einer freien Lizenz.
 
-       auftrag.mp3 (Musik zur Ansprache Hermanns von Salza) ist mit ElevenLabs Music erzeugt, auftrag-rede.mp3,
-       auftrag-bruder.mp3, auftrag-vater.mp3 und auftrag-freund.mp3 sind mit ElevenLabs gesprochen (Stimme aus
-       der Stimmenbibliothek, bezahlter Plan). Diese Aufnahmen stehen nicht unter einer freien Lizenz.
+       auftrag.mp3 (Musik zur Ansprache Hermanns von Salza) ist mit ElevenLabs Music erzeugt, auftrag-rede.mp3
+       und auftrag-anrede.mp3 sind mit ElevenLabs gesprochen (Stimme aus
+       der Stimmenbibliothek, bezahlter Plan). auftrag-film.mp4 ist aus dem eigenen Bildnis und dieser Stimme mit
+       HeyGen Avatar 6 über Scenario (bezahlter Plan) erzeugt, Kerzen und Wand sind nachbearbeitet.
+       Diese Aufnahmen stehen nicht unter einer freien Lizenz.
