@@ -53,6 +53,14 @@ fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogel
        Siedler kommen an (geschnitten mit werkzeuge/ankunftsklang.py):
        rind, schaf, huhn, hund, gewirr  Tiere und Stimmen auf dem Markt aus 0 A.D., wie oben (CC BY-SA 3.0)
 
+       Geläut fertiger Gotteshäuser (geschnitten mit werkzeuge/glockenklang.py):
+       laeutkapelle  Glocke einer Kapelle aus dem Spiel Unknown Horizons, Unknown Horizons Team
+                     (github.com/unknown-horizons/unknown-horizons, content/audio/sounds/chapel.ogg), CC BY-SA 3.0; gekürzt, lautheitsangeglichen.
+       Von Wikimedia Commons (commons.wikimedia.org), gekürzt, einkanalig, lautheitsangeglichen; die Ausschnitte stehen unter derselben Lizenz:
+       laeutpfarre   Mannheim-Wohlgelegen-St-Bonifatius-Kirche-Glocken.ogg, Frank, CC BY-SA 3.0
+       laeutorden    Mannheim-Christuskirche-Glocken.ogg, Frank, CC BY-SA 3.0
+       laeutdom      150105 MF 7 Glocken.ogg (Frauenkirche München), Rongaman, CC BY-SA 4.0
+
 ../assets/ankunft/  Ochsenwagen, Vieh, Frauen und Kinder der Ankunftsszene: gerechnet mit werkzeuge/ankunft3d.py aus Modellen
        und Texturen von 0 A.D., Wildfire Games (wildfiregames.com), CC BY-SA 3.0; umgefärbt, beladen und neu zusammengestellt.
        Diese Bilder stehen ebenfalls unter CC BY-SA 3.0. Siedler und Knecht sind eigene Modelle.
