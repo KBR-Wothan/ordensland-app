@@ -7,8 +7,8 @@
 <meta name="claude:search" content="Rundenbasiertes Aufbau- und Strategiespiel als spielbarer Prototyp: Siedler gründen Orte im mittelalterlichen Ordensland an der Ostsee, roden Wald, legen Äcker an und bauen Wirtschaftsketten auf. Mit Forschungsbaum, Handel und unterschiedlich starken Militäreinheiten gegen befestigte Burgwälle. Hexfeld-Karte als frei drehbare 3D-Landschaft oder flache Karte, bedienbar mit Maus und Touch.">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
 
-  <script type="module" crossorigin src="./assets/index-D690ghKd.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Dke02HUz.css">
+  <script type="module" crossorigin src="./assets/index-C24EMAgE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-V8SH2163.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
@@ -32,19 +32,26 @@
  <button class="stat ico" id="sMis" data-ic="missionen" hidden></button>
  <span class="sp"></span>
  <nav id="adv">
-  <button id="bTowns" data-ic="orte" data-tt="Orte im Überblick&#10;F2"></button>
-  <button id="bUnits" data-ic="einheiten" data-tt="Einheiten im Überblick&#10;F3"></button>
-  <button id="bHero" data-ic="held" data-tt="Deine Figur: Fertigkeiten, Sitz und Studium&#10;Taste H"></button>
-  <button id="bPow" data-ic="maechte" data-tt="Mächte und Rivalen&#10;F4"></button>
-  <button id="bPapst" data-ic="papst" data-tt="Papst: Glaubenspunkte und Gnaden&#10;F5"></button>
-  <button id="bMis" data-ic="missionen" data-tt="Historische Missionen&#10;F7"></button>
-  <button id="bLex" data-ic="chronik" data-tt="Chronik des Ordenslands&#10;F8"></button>
-  <button id="bZiele" data-ic="ziele" data-tt="Ziele: Siege, Missionen, Wertung, Statistik&#10;F9 · Statistik F10"></button>
-  <button id="bLog" data-ic="meldungen" data-tt="Alle Meldungen"></button>
-  <button id="bHelp" data-ic="hilfe" data-tt="Hilfe: Regeln und Tasten&#10;F1"></button>
-  <button id="bFb" data-ic="rueckmeldung" data-tt="Rückmeldung geben&#10;Fehler, Ideen, Balance an die Entwickler"></button>
-  <button id="bNeu" data-ic="info" data-tt="Was ist neu?&#10;Versionshistorie: was sich im Spiel geändert hat"></button>
-  <button id="bSave" data-ic="spielstand" data-tt="Spiel&#10;Speichern, laden, neues Spiel, Einstellungen"></button>
+  <div class="ag" role="group" aria-label="Ordensreich &amp; Übersichten">
+   <button id="bTowns" data-ic="orte" data-tt="Orte im Überblick&#10;F2"></button>
+   <button id="bWirt" data-ic="mark" data-tt="Wirtschaft und Handel&#10;Ordenskasse: Einnahmen, Ausgaben, Handel"></button>
+   <div class="mz"><button id="mDip" aria-haspopup="menu" aria-expanded="false" data-ic="maechte" data-tt="Diplomatie&#10;Mächte, Papst und deine Figur"></button><div class="mm" role="menu" hidden>
+    <button id="bPow" role="menuitem" data-ic="maechte" data-tt="Mächte und Rivalen&#10;F4"><span>Mächte und Rivalen</span></button><button id="bPapst" role="menuitem" data-ic="papst" data-tt="Papst: Glaubenspunkte und Gnaden&#10;F5"><span>Papst und Gnaden</span></button><button id="bHero" role="menuitem" data-ic="held" data-tt="Deine Figur: Fertigkeiten, Sitz und Studium&#10;Taste H"><span>Deine Figur</span></button></div></div>
+   <button id="bUnits" data-ic="einheiten" data-tt="Truppen und Einheiten im Überblick&#10;F3"></button>
+   <div class="mz"><button id="mAuf" aria-haspopup="menu" aria-expanded="false" data-ic="ziele" data-tt="Forschung und Aufträge&#10;Forschungsbaum, Ziele, historische Missionen"></button><div class="mm" role="menu" hidden>
+    <button id="bTech" role="menuitem" data-ic="wissen" data-tt="Forschungsbaum&#10;F6"><span>Forschungsbaum</span></button><button id="bZiele" role="menuitem" data-ic="ziele" data-tt="Ziele: Siege, Missionen, Wertung, Statistik&#10;F9 · Statistik F10"><span>Ziele und Wertung</span></button><button id="bMis" role="menuitem" data-ic="missionen" data-tt="Historische Missionen&#10;F7"><span>Historische Missionen</span></button></div></div>
+  </div>
+  <i class="ts"></i>
+  <div class="ag" role="group" aria-label="Meldungen &amp; Chronik">
+   <button id="bLog" data-ic="meldungen" data-tt="Alle Meldungen"></button>
+   <button id="bLex" data-ic="chronik" data-tt="Chronik des Ordenslands&#10;F8"></button>
+  </div>
+  <i class="ts"></i>
+  <div class="ag" role="group" aria-label="Hilfe &amp; Einstellungen">
+   <div class="mz"><button id="mHilfe" aria-haspopup="menu" aria-expanded="false" data-ic="hilfe" data-tt="Hilfe&#10;Regeln und Tasten, Rückmeldung, Neuerungen"></button><div class="mm" role="menu" hidden>
+    <button id="bHelp" role="menuitem" data-ic="hilfe" data-tt="Hilfe: Regeln und Tasten&#10;F1"><span>Regeln und Tasten</span></button><button id="bNeu" role="menuitem" data-ic="info" data-tt="Was ist neu?&#10;Versionshistorie: was sich im Spiel geändert hat"><span>Was ist neu?</span></button><button id="bFb" role="menuitem" data-ic="rueckmeldung" data-tt="Rückmeldung geben&#10;Fehler, Ideen, Balance an die Entwickler"><span>Rückmeldung geben</span></button></div></div>
+   <button id="bSave" data-ic="spielstand" data-tt="Spiel&#10;Speichern, laden, neues Spiel, Einstellungen"></button>
+  </div>
  </nav>
  <div id="ortkopf"></div>
 </header>
@@ -56,9 +63,9 @@
   <div id="zoom"><button id="zIn" aria-label="Hineinzoomen" data-tt="Hineinzoomen&#10;+">+</button><button id="zOut" aria-label="Herauszoomen" data-tt="Herauszoomen&#10;−">−</button><button id="zRotL" class="r3" aria-label="Nach links drehen">⟲</button><button id="zRotR" class="r3" aria-label="Nach rechts drehen">⟳</button><button id="zErtrag" class="r2" aria-label="Erträge zeigen" data-tt="Erträge je Feld zeigen&#10;Y" data-ic="nahrung"></button><button id="zDroh" class="r2" aria-label="Bedrohung zeigen" data-tt="Linse Bedrohung&#10;Wie weit sichtbare Gegner in einer Runde kommen, Orte ohne Wache" data-ic="angriff"></button><button id="zAnschl" class="r2" aria-label="Anschluss ans Wasser zeigen" data-tt="Linse Anschluss&#10;Welche Orte über Weg oder Straße mit dem Wasser verbunden sind (bessere Preise)" data-ic="schiff"></button><button id="zWege"></button><button id="zMode" class="mode"></button></div>
  </div>
  <div id="leiste">
-  <div id="lMini" class="platte"></div>
+  <div id="lMini" class="platte"><div id="miniT"></div></div>
   <div id="lFeld" class="platte"><div id="card"></div><div id="lBild"></div><div id="lGrund"></div></div>
-  <div id="lCmd"></div>
+  <div id="lCmd" class="platte"></div>
   <div id="endbox"><button id="bEndF" aria-label="Runde trotzdem beenden" style="display:none" data-ic="ende"></button><button id="bLauf" aria-label="Weiterlaufen, bis etwas geschieht" style="display:none" data-ic="lauf"></button><button id="bEnd" class="main">Runde beenden</button></div>
  </div>
 </div>
