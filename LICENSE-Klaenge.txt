@@ -74,5 +74,8 @@ stimme/ Antworten der Scharen beim Anwählen, in alten Mundarten (mittelhochdeut
        HeyGen Avatar 6 über Scenario (bezahlter Plan) erzeugt, Kerzen und Wand sind nachbearbeitet.
        eyal-musik.mp3, eyal-rede.mp3 und eyal-film.mp4 (Ansprache an Eyal) sind auf demselben Weg entstanden,
        der Gelehrte spricht mit einer zweiten Stimme aus der ElevenLabs-Stimmenbibliothek.
+       eyal-abschied-1.mp3 ist mit ElevenLabs gesprochen (Stimme aus der Stimmenbibliothek, bezahlter Plan).
+       portraets/eyal-abschied-1.mp4 (Abschiedsfilm dazu) ist mit HeyGen Avatar 6 über Scenario (bezahlter Plan) aus dem gemalten Bildnis entstanden.
        eyal-hymne.mp3 (Hymne Eyals, eigener hebräischer Text) und eyal-lied-1 bis -3.mp3 (Ansprache als Lied, eigener Text) sind mit Google Lyria 4 über Scenario (bezahlter Plan) erzeugt.
        Diese Aufnahmen stehen nicht unter einer freien Lizenz.
+       bericht-*-s8.mp3 (Vorlesestimme der Forschungsberichte) sind mit Supertonic 3 (Supertone Inc., Modell unter OpenRAIL-M) künstlich erzeugt.
