@@ -39,6 +39,17 @@ fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogel
                     dr19, https://freesound.org/s/353907/ , alle CC0
        saat         wyronroberth, https://freesound.org/s/516249/ , CC0
 
+       Figuren auf dem Marsch (geschnitten und gemischt mit werkzeuge/marschklang.py; alles echte Aufnahmen):
+       huf, hufweg, hufbohle  einzelne Hufschläge, Schritte auf Kies und Holz aus 0 A.D., wie oben (CC BY-SA 3.0)
+       tritt, trittweg, trittbohle, trittschnee, hufschnee  Schritte auf Gras, Kies, Holz und Schnee aus 0 A.D. (CC BY-SA 3.0)
+       trittlaub, trittnass, hufnass  gemischt: 0 A.D. mit raschelndem Laub (qubodup u. a.) und Wasser (ezwa, qubodup,
+                    rubberduck) von OpenGameArt, https://opengameart.org , CC0; die Mischung steht unter CC BY-SA 3.0
+       kette        kleine Ketten, „80 CC0 RPG SFX“ von rubberduck, https://opengameart.org , CC0
+       gurt, leder  Schnallen, Leder, Tuch: „RPG Audio“ von Kenney, https://kenney.nl , CC0
+       wagen        „WWS Woodenwagon“, Work With Sounds, CC BY 4.0
+       fahrt        Fahrwasser und knarrender Rumpf aus 0 A.D. (CC BY-SA 3.0)
+       stake        Wasser am Floß: qubodup, https://opengameart.org , CC0
+
 stimme/ Antworten der Scharen beim Anwählen, in alten Mundarten (mittelhochdeutsch, ostmitteldeutsch,
        mittelniederdeutsch), Ordensbrüder und Ritter mit lateinischem Spruch, Söldner tschechisch, Prußen
        altpreußisch. Gesprochen mit ElevenLabs (https://elevenlabs.io, bezahlter Plan mit Nutzungsrecht
