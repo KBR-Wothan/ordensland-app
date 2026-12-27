@@ -50,6 +50,13 @@ fx/    Schwerter, Schreie, Rufe, Pferde, Hufe, Bogen, Pfeileinschläge und Vogel
        fahrt        Fahrwasser und knarrender Rumpf aus 0 A.D. (CC BY-SA 3.0)
        stake        Wasser am Floß: qubodup, https://opengameart.org , CC0
 
+       Siedler kommen an (geschnitten mit werkzeuge/ankunftsklang.py):
+       rind, schaf, huhn, hund, gewirr  Tiere und Stimmen auf dem Markt aus 0 A.D., wie oben (CC BY-SA 3.0)
+
+../assets/ankunft/  Ochsenwagen, Vieh, Frauen und Kinder der Ankunftsszene: gerechnet mit werkzeuge/ankunft3d.py aus Modellen
+       und Texturen von 0 A.D., Wildfire Games (wildfiregames.com), CC BY-SA 3.0; umgefärbt, beladen und neu zusammengestellt.
+       Diese Bilder stehen ebenfalls unter CC BY-SA 3.0. Siedler und Knecht sind eigene Modelle.
+
 stimme/ Antworten der Scharen beim Anwählen, in alten Mundarten (mittelhochdeutsch, ostmitteldeutsch,
        mittelniederdeutsch), Ordensbrüder und Ritter mit lateinischem Spruch, Söldner tschechisch, Prußen
        altpreußisch. Gesprochen mit ElevenLabs (https://elevenlabs.io, bezahlter Plan mit Nutzungsrecht
