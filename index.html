@@ -7,8 +7,9 @@
 <meta name="claude:search" content="Rundenbasiertes Aufbau- und Strategiespiel als spielbarer Prototyp: Siedler gründen Orte im mittelalterlichen Ordensland an der Ostsee, roden Wald, legen Äcker an und bauen Wirtschaftsketten auf. Mit Forschungsbaum, Handel und unterschiedlich starken Militäreinheiten gegen befestigte Burgwälle. Hexfeld-Karte als frei drehbare 3D-Landschaft oder flache Karte, bedienbar mit Maus und Touch.">
 <script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
 
-  <script type="module" crossorigin src="./assets/index-DsIxgiU3.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-ClZjPR8N.css">
+  <script type="module" crossorigin src="./assets/index-BWz9v_X3.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/ritter-DUvGqk0D.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-DCI5QqH7.css">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
@@ -29,6 +30,7 @@
  <span class="stat ico" id="stEw" data-ic="orte"><b id="sEw"></b></span>
  <span class="stat ico" id="stBern" data-ic="bernstein" style="display:none"><b id="sBern"></b></span>
  <button class="stat ico res" id="sRes" data-ic="wissen"></button>
+ <button class="stat ico" id="stRuhm" data-ic="ruhm" hidden></button>
  <button class="stat ico" id="sMis" data-ic="missionen" hidden></button>
  <span class="sp"></span>
  <nav id="adv">
@@ -57,10 +59,10 @@
 </header>
 <div id="wrap">
  <div id="mapbox"><canvas id="tg"></canvas><canvas id="gl"></canvas><canvas id="cv"></canvas>
-  <div id="mleiste"></div><div id="notes"></div><div id="tip"></div><div id="rat"></div><div id="ylegend"></div><div id="ort" hidden></div>
+  <div id="mleiste"></div><div id="notes"></div><div id="tip"></div><div id="links"><div id="auftrag" hidden></div><div id="rat"></div></div><div id="ylegend"></div><div id="ort" hidden></div><div id="siedl" hidden></div>
   <div id="laufi" role="status" hidden></div>
   <div id="wegebau" role="dialog" aria-label="Wegebau" hidden></div>
-  <div id="zoom"><button id="zIn" aria-label="Hineinzoomen" data-tt="Hineinzoomen&#10;+">+</button><button id="zOut" aria-label="Herauszoomen" data-tt="Herauszoomen&#10;−">−</button><button id="zRotL" class="r3" aria-label="Nach links drehen">⟲</button><button id="zRotR" class="r3" aria-label="Nach rechts drehen">⟳</button><button id="zErtrag" class="r2" aria-label="Erträge zeigen" data-tt="Erträge je Feld zeigen&#10;Y" data-ic="nahrung"></button><button id="zDroh" class="r2" aria-label="Bedrohung zeigen" data-tt="Linse Bedrohung&#10;Wie weit sichtbare Gegner in einer Runde kommen, Orte ohne Wache" data-ic="angriff"></button><button id="zAnschl" class="r2" aria-label="Anschluss ans Wasser zeigen" data-tt="Linse Anschluss&#10;Welche Orte über Weg oder Straße mit dem Wasser verbunden sind (bessere Preise)" data-ic="schiff"></button><button id="zWege"></button><button id="zMode" class="mode"></button></div>
+  <div id="zoom"><button id="zIn" aria-label="Hineinzoomen" data-tt="Hineinzoomen&#10;+">+</button><button id="zOut" aria-label="Herauszoomen" data-tt="Herauszoomen&#10;−">−</button><button id="zRotL" class="r3" aria-label="Nach links drehen">⟲</button><button id="zRotR" class="r3" aria-label="Nach rechts drehen">⟳</button><button id="zErtrag" class="r2" aria-label="Erträge zeigen" data-tt="Erträge je Feld zeigen&#10;Y" data-ic="nahrung"></button><button id="zDroh" class="r2" aria-label="Bedrohung zeigen" data-tt="Linse Bedrohung&#10;Wie weit sichtbare Gegner in einer Runde kommen, Orte ohne Wache" data-ic="angriff"></button><button id="zAnschl" class="r2" aria-label="Anschluss ans Wasser zeigen" data-tt="Linse Anschluss&#10;Welche Orte über Weg oder Straße mit dem Wasser verbunden sind (bessere Preise)" data-ic="schiff"></button><button id="zLief" class="r2" aria-label="Dauerlieferungen zeigen" data-tt="Linse Lieferungen&#10;Strecken der Dauerlieferungen, rot wo sie stocken" data-ic="weg"></button><button id="zWege"></button><button id="zMode" class="mode"></button></div>
  </div>
  <div id="leiste">
   <div id="lMini" class="platte"><div id="miniT"></div></div>
